@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.2-tv/Hamyra-TV.apk",
-  "apkUrl32": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.2-tv/Hamyra-TV-32bit.apk",
-  "releaseNotes": "💙 New: Support Hamyra — a Donate option in Settings (bKash Bangla QR). If Hamyra helps you, a small tip keeps it free & running — fully optional, scan or Send Money.\n• Kids section — cartoons & anime in one safe place\n• More Series rails — Hindi Dubbed, Korean & Anime\n• Big-screen player fix — the red scrub handle now focuses cleanly with a bright ring and sits right on the progress line, so seeking with the remote is effortless\n• Settings is fully D-pad navigable, with smoother focus throughout\n• 212 live TV channels — Star Plus, Star Gold, Star Movies, Colors, Sony & more\n\nThank you for being with us — we keep improving from your feedback. 💙\n\n──────────────────────\n\n💙 নতুন: Support Hamyra — Settings-এ একটা Donate option (বিকাশ Bangla QR)। Hamyra ভালো লাগলে ছোট্ট একটা tip দিয়ে পাশে থাকতে পারেন — সম্পূর্ণ optional, QR scan করুন বা Send Money করুন।\n• Kids section — কার্টুন ও অ্যানিমে এক নিরাপদ জায়গায়\n• আরও Series rail — Hindi Dubbed, Korean ও Anime\n• বড় স্ক্রিনের player ঠিক — red scrub বল এখন পরিষ্কার focus হয় (উজ্জ্বল ring) আর progress লাইনের ঠিক উপরে বসে, রিমোট দিয়ে seek করা সহজ\n• Settings পুরো D-pad দিয়ে navigate করা যায়, focus আরও smooth\n• ২১২টি লাইভ টিভি চ্যানেল — Star Plus, Star Gold, Star Movies, Colors, Sony সহ\n\nআপনাদের পাশে পেয়ে কৃতজ্ঞ — feedback অনুযায়ী আমরা update দিতে থাকব। 💙",
+  "versionCode": 5,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.3-tv/Hamyra-TV.apk",
+  "apkUrl32": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.3-tv/Hamyra-TV-32bit.apk",
+  "releaseNotes": "🔔 Never miss a new release — Hamyra now alerts you the moment new Movies, Series & Natok are added, with a brand-new \"New on Hamyra\" feed right inside the app.\n• Dedicated Korean, Anime & Sports sections — jump straight to what you love\n• Smarter search with instant suggestions as you type\n• A cleaner Notifications screen showing everything new at a glance\n• Smoother scrolling, faster playback & many stability fixes\n\nUpdate now and never miss what's new! 💙\n\n──────────────────────\n\n🔔 নতুন কিছু আর মিস হবে না — নতুন Movie, Series বা Natok যোগ হলেই Hamyra এখন সাথে সাথে জানিয়ে দেবে, সাথে অ্যাপের ভেতরেই নতুন \"New on Hamyra\" ফিড।\n• Korean, Anime ও Sports-এর জন্য আলাদা সেকশন — পছন্দেরটা এক ট্যাপেই\n• টাইপ করার সাথে সাথেই instant suggestion সহ smarter search\n• নতুন সব কিছু এক নজরে — পরিষ্কার Notifications স্ক্রিন\n• আরও smooth scroll, faster playback আর অনেক stability fix\n\nএখনই Update করুন! 💙",
   "forceUpdate": false,
   "minRequiredVersionCode": 1
 }
