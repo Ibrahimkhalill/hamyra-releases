@@ -1,0 +1,8 @@
+{
+  "versionName": "1.0.0",
+  "windowsUrl": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.0-desktop/Hamyra-Setup-1.0.0.exe",
+  "macArm64Url": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.0-desktop/Hamyra-1.0.0-arm64.dmg",
+  "macX64Url": "https://github.com/Ibrahimkhalill/hamyra-releases/releases/download/v1.0-desktop/Hamyra-1.0.0-x64.zip",
+  "releaseNotes": "🖥️ Hamyra for Desktop 1.0 — the first desktop release.\n• Built-in native player — plays 4K, HEVC and MKV files straight from your own internet (Windows; Mac)\n• Pick a quality your way — files grouped by 4K / 1080p / 720p with sizes, a ⭐ recommended choice, and backups\n• Fast downloads — Save-as once, then background downloads with progress, queue (5 at a time), retry and notifications\n• Live TV & Sports play directly, including channels that were slow on the website\n• Live match streams (Tapmad) play direct from your connection\n\n──────────────────────\n\n🖥️ Hamyra Desktop 1.0 — ডেস্কটপের প্রথম রিলিজ।\n• Built-in native player — 4K, HEVC ও MKV ফাইল সরাসরি আপনার নিজের ইন্টারনেট থেকে চলে (Windows; Mac)\n• নিজের মতো quality বাছুন — 4K / 1080p / 720p ভাগ করা, size সহ, ⭐ Recommended ও backup link\n• দ্রুত ডাউনলোড — একবার Save-as, তারপর background-এ progress, queue (একসাথে ৫টা), retry ও notification\n• Live TV ও Sports সরাসরি চলে, ওয়েবসাইটে যে channel ধীর ছিল সেগুলোও\n• Live match (Tapmad) সরাসরি আপনার connection থেকে চলে",
+  "forceUpdate": false
+}
